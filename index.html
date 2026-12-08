@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>German Monroy · Cybersecurity Portfolio</title>
+  <meta name="description" content="Portfolio of German Monroy, aspiring SOC analyst. Hands-on Wazuh SIEM lab, certifications and experience.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0e13">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand mono" href="#home" aria-label="Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>german@portfolio</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#certs" data-i18n="nav.certs">Certifications</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="lang mono" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript><p class="wrap noscript">This portfolio needs JavaScript to display its content. / Este portafolio necesita JavaScript para mostrar su contenido.</p></noscript>
+
+    <!-- ======================================================== HOME -->
+    <section id="home" class="hero wrap">
+      <div class="hero-top">
+        <p class="eyebrow mono"><span class="live-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Cybersecurity portfolio · live</span></p>
+        <h1><span class="grad" id="hero-name">German Monroy</span></h1>
+        <p class="hero-role" id="hero-role"></p>
+        <p class="hero-sub" id="hero-sub"></p>
+      </div>
+
+      <div class="hero-grid">
+        <section class="term" id="term" data-i18n-attr="aria-label:term.aria">
+          <div class="term-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="term-title mono">german@portfolio: ~</span>
+            <span class="term-skip mono" data-i18n="term.skipHint">click to skip animation</span>
+          </div>
+          <div class="term-out mono" id="term-out" role="log" aria-live="off"></div>
+          <form class="term-in mono" id="term-form" autocomplete="off">
+            <label class="ps1" for="term-input">german@portfolio<span class="sep">:</span><span class="path">~</span><span class="sep">$</span></label>
+            <input id="term-input" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" data-i18n-attr="placeholder:term.placeholder">
+          </form>
+          <div class="chips">
+            <span class="chips-label mono" data-i18n="term.chips">Try a command</span>
+            <div class="chips-list" id="quick-cmds"></div>
+          </div>
+        </section>
+
+        <aside class="panel status" aria-labelledby="status-h">
+          <h2 class="panel-h mono" id="status-h" data-i18n="status.title">Status</h2>
+          <div id="status-body"></div>
+        </aside>
+      </div>
+
+      <div class="kpis" id="kpis"></div>
+    </section>
+
+    <!-- ===================================================== PROJECTS -->
+    <section id="projects" class="section wrap">
+      <header class="sec-h">
+        <span class="sec-n mono">01</span>
+        <h2 data-i18n="projects.title">Projects</h2>
+        <p class="sec-sub" data-i18n="projects.intro">Hands-on labs, documented with evidence. New ones are added as I finish them.</p>
+      </header>
+      <div class="features" id="project-features"></div>
+      <div class="next" id="project-next"></div>
+    </section>
+
+    <!-- ================================================ CERTIFICATIONS -->
+    <section id="certs" class="section wrap">
+      <header class="sec-h">
+        <span class="sec-n mono">02</span>
+        <h2 data-i18n="certs.title">Certifications</h2>
+        <p class="sec-sub" data-i18n="certs.intro">Click a certificate to enlarge it.</p>
+      </header>
+      <div class="cert-grid" id="cert-grid"></div>
+    </section>
+
+    <!-- =================================================== EXPERIENCE -->
+    <section id="experience" class="section wrap">
+      <header class="sec-h">
+        <span class="sec-n mono">03</span>
+        <h2 data-i18n="experience.title">Experience</h2>
+      </header>
+      <div class="panel xp reveal" id="xp"></div>
+    </section>
+
+    <!-- ====================================================== CONTACT -->
+    <section id="contact" class="section wrap">
+      <header class="sec-h">
+        <span class="sec-n mono">04</span>
+        <h2 data-i18n="contact.title">Contact</h2>
+        <p class="sec-sub" data-i18n="contact.intro">Open to junior SOC and security analyst roles. Let's talk.</p>
+      </header>
+      <div class="contact-grid">
+        <div class="contact-side">
+          <div class="contact-row" id="contact-links"></div>
+          <p class="tip mono" data-i18n="contact.tip">Tip: type  sudo hire german  in the terminal at the top.</p>
+        </div>
+
+        <div class="panel cform-wrap reveal">
+          <form id="cform" class="cform" novalidate>
+            <h3 class="panel-h mono" data-i18n="form.title">Send me a message</h3>
+            <div class="field">
+              <label for="cf-name" data-i18n="form.name">Name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+              <p class="ferr" id="cf-name-err" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="cf-email" data-i18n="form.email">Your email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="120" required>
+              <p class="ferr" id="cf-email-err" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="cf-message" data-i18n="form.message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" maxlength="2000" required></textarea>
+              <p class="ferr" id="cf-message-err" role="alert"></p>
+            </div>
+            <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+            <div class="factions">
+              <button class="btn primary" type="submit" id="cf-send" data-i18n="form.send">Send message</button>
+              <p class="fnote" data-i18n="form.note">Your message is emailed to me directly. Nothing is stored on this site.</p>
+            </div>
+            <p class="cstatus" id="cf-status" role="status" aria-live="polite"></p>
+          </form>
+          <div class="cdone" id="cf-done" hidden role="status"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <span class="mono">© <span id="year"></span> German F. Monroy Rumay</span>
+      <span class="muted" data-i18n="footer.note">Built by hand with HTML, CSS and JavaScript. No trackers, no cookies, no third-party scripts.</span>
+    </div>
+  </footer>
+
+  <!-- Image viewer (certificates and project evidence) -->
+  <dialog id="lightbox" class="lightbox">
+    <div class="lb-in">
+      <button type="button" class="lb-close" id="lb-close" aria-label="Close">×</button>
+      <img id="lb-img" alt="">
+      <p class="lb-cap mono" id="lb-cap"></p>
+    </div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

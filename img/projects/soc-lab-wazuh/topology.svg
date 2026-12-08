@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Lab topology</title>
+<desc id="d">Kali Linux attacks an Ubuntu Server victim. The victim's Wazuh agent sends logs to the Wazuh server, and the analyst reads alerts in the Wazuh dashboard. All three machines share an isolated NAT network called LabSec.</desc>
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff6b6b"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3ddc97"/></marker>
+  <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4cc9f0"/></marker>
+</defs>
+<rect width="720" height="360" fill="#0f1721"/>
+<rect x="18" y="44" width="684" height="298" rx="18" fill="none" stroke="#2b3b4f" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="34" y="31" fill="#93a3b5" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Isolated NAT network “LabSec” · not bridged to the home network</text>
+
+<rect x="44" y="100" width="190" height="120" rx="12" fill="#151f2b" stroke="#ff6b6b" stroke-width="2"/>
+<text x="139" y="136" text-anchor="middle" fill="#fff" font-size="18" font-weight="700" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">Kali Linux</text>
+<text x="139" y="158" text-anchor="middle" fill="#ff6b6b" font-size="12" letter-spacing="2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">ATTACKER</text>
+<text x="139" y="186" text-anchor="middle" fill="#93a3b5" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Nmap · Hydra · Nikto</text>
+
+<rect x="486" y="100" width="190" height="120" rx="12" fill="#151f2b" stroke="#f5b942" stroke-width="2"/>
+<text x="581" y="136" text-anchor="middle" fill="#fff" font-size="18" font-weight="700" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">Ubuntu Server</text>
+<text x="581" y="158" text-anchor="middle" fill="#f5b942" font-size="12" letter-spacing="2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">VICTIM</text>
+<text x="581" y="182" text-anchor="middle" fill="#93a3b5" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Apache · DVWA · SSH</text>
+<text x="581" y="202" text-anchor="middle" fill="#93a3b5" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">+ Wazuh agent</text>
+
+<rect x="265" y="248" width="190" height="78" rx="12" fill="#151f2b" stroke="#3ddc97" stroke-width="2"/>
+<text x="360" y="277" text-anchor="middle" fill="#fff" font-size="18" font-weight="700" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">Wazuh Server</text>
+<text x="360" y="297" text-anchor="middle" fill="#3ddc97" font-size="12" letter-spacing="2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">SIEM</text>
+<text x="360" y="316" text-anchor="middle" fill="#93a3b5" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Manager · Indexer · Dashboard</text>
+
+<line x1="238" y1="160" x2="482" y2="160" stroke="#ff6b6b" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="360" y="145" text-anchor="middle" fill="#ff6b6b" font-size="14" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">attacks</text>
+<text x="360" y="184" text-anchor="middle" fill="#93a3b5" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">scan · brute force · web</text>
+
+<path d="M581 224 C581 287 520 287 459 287" fill="none" stroke="#3ddc97" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="560" y="262" fill="#3ddc97" font-size="13" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">logs &amp; file changes</text>
+
+<path d="M261 287 C175 287 139 270 139 224" fill="none" stroke="#4cc9f0" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ab)"/>
+<text x="46" y="268" fill="#4cc9f0" font-size="13" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">analyst reads alerts</text>
+</svg>
