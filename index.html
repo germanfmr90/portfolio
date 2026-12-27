@@ -45,29 +45,27 @@
         <p class="hero-sub" id="hero-sub"></p>
       </div>
 
-      <div class="hero-grid">
-        <section class="term" id="term" data-i18n-attr="aria-label:term.aria">
-          <div class="term-bar">
-            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <span class="term-title mono">german@portfolio: ~</span>
-            <span class="term-skip mono" data-i18n="term.skipHint">click to skip animation</span>
-          </div>
-          <div class="term-out mono" id="term-out" role="log" aria-live="off"></div>
-          <form class="term-in mono" id="term-form" autocomplete="off">
-            <label class="ps1" for="term-input">german@portfolio<span class="sep">:</span><span class="path">~</span><span class="sep">$</span></label>
-            <input id="term-input" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" data-i18n-attr="placeholder:term.placeholder">
-          </form>
-          <div class="chips">
-            <span class="chips-label mono" data-i18n="term.chips">Try a command</span>
-            <div class="chips-list" id="quick-cmds"></div>
-          </div>
-        </section>
+      <aside class="panel status" aria-labelledby="status-h">
+        <h2 class="panel-h mono" id="status-h" data-i18n="status.title">Status</h2>
+        <div id="status-body"></div>
+      </aside>
 
-        <aside class="panel status" aria-labelledby="status-h">
-          <h2 class="panel-h mono" id="status-h" data-i18n="status.title">Status</h2>
-          <div id="status-body"></div>
-        </aside>
-      </div>
+      <section class="term" id="term" data-i18n-attr="aria-label:term.aria">
+        <div class="term-bar">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="term-title mono">german@portfolio: ~</span>
+          <span class="term-skip mono" data-i18n="term.skipHint">click to skip animation</span>
+        </div>
+        <div class="term-out mono" id="term-out" role="log" aria-live="off"></div>
+        <form class="term-in mono" id="term-form" autocomplete="off">
+          <label class="ps1" for="term-input">german@portfolio<span class="sep">:</span><span class="path">~</span><span class="sep">$</span></label>
+          <input id="term-input" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" data-i18n-attr="placeholder:term.placeholder">
+        </form>
+        <div class="chips">
+          <span class="chips-label mono" data-i18n="term.chips">Try a command</span>
+          <div class="chips-list" id="quick-cmds"></div>
+        </div>
+      </section>
 
       <div class="kpis" id="kpis"></div>
     </section>
