@@ -100,6 +100,38 @@ window.PORTFOLIO = {
   // findings[].result: "detected" | "partial" | "missed"
   projects: [
     {
+      id: "home-network-audit-nmap",
+      status: "done",
+      date: { en: "Dec 2026", es: "Dic 2026" },
+      title: {
+        en: "Home Network Asset Inventory & Risk Audit (Nmap)",
+        es: "Inventario y auditoría de riesgo de red doméstica (Nmap)"
+      },
+      summary: {
+        en: "A full asset inventory of my own home network: every connected device discovered, port-scanned and checked for known vulnerabilities.",
+        es: "Un inventario completo de activos de mi propia red doméstica: cada dispositivo conectado, descubierto, escaneado y revisado contra vulnerabilidades conocidas."
+      },
+      highlight: {
+        en: "The router runs dnsmasq from 2017, exposed to the publicly documented “DNSpooq” (CVE-2020-25681 to 25687) and “KeyTrap” (CVE-2023-50387) flaws, plus UPnP open on a non-standard port — a known remote-exploitation vector.",
+        es: "El router corre una versión de dnsmasq de 2017, expuesta a las fallas públicamente documentadas “DNSpooq” (CVE-2020-25681 a 25687) y “KeyTrap” (CVE-2023-50387), además de UPnP activo en un puerto no estándar: un vector de explotación remota conocido."
+      },
+      gaps: {
+        en: "One IoT device showed no open TCP ports; a UDP scan would be needed to fully rule out exposed services on it.",
+        es: "Un dispositivo IoT no mostró puertos TCP abiertos; haría falta un escaneo UDP para descartar del todo servicios expuestos en él."
+      },
+      tech: ["Nmap", "Zenmap", "Kali Linux", "Vulners NSE", "CVE research"],
+      images: [
+        { src: "img/projects/home-network-audit-nmap/topology",
+          caption: { en: "Network map: 7 devices discovered", es: "Mapa de red: 7 dispositivos descubiertos" },
+          alt: { en: "Zenmap topology view of the home network", es: "Vista de topología de Zenmap de la red doméstica" } },
+        { src: "img/projects/home-network-audit-nmap/router-scan",
+          caption: { en: "Router: outdated dnsmasq + UPnP exposed", es: "Router: dnsmasq desactualizado + UPnP expuesto" } },
+        { src: "img/projects/home-network-audit-nmap/roku-scan",
+          caption: { en: "Streaming device: unauthenticated remote-control API", es: "Dispositivo de streaming: API de control remoto sin autenticación" } }
+      ],
+      links: { repo: "", report: "", demo: "" }
+    },
+    {
       id: "soc-lab-wazuh",
       status: "done",
       date: { en: "Dec 2026", es: "Dic 2026" },
